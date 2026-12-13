@@ -43,4 +43,4 @@ Issues and fixes I sent to the projects I build on:
 
 ### Contact
 
-[fabrknt.com](https://fabrknt.com) · X [@fabrknt](https://x.com/fabrknt) · [LinkedIn](https://www.linkedin.com/in/hiroyuki-saito/)
+X [@psyto](https://x.com/psyto) · [fabrknt.com](https://fabrknt.com) ([@fabrknt](https://x.com/fabrknt)) · [LinkedIn](https://www.linkedin.com/in/hiroyuki-saito/)
