@@ -6,6 +6,7 @@ I build onchain market infrastructure on Solana, Hyperliquid, Reth and Uniswap.
 ### 🏆 Prizes
 
 - **ETHGlobal Agentic Markets** (2026-12) · [hookpit](https://ethglobal.com/showcase/hookpit-ckj2h) · Uniswap Foundation, Build with Uniswap: **2nd place**
+- **Colosseum Crypto World's Fair** (2026-10) · [Sworn](https://github.com/psyto/sworn) · Honorable Mention (top 4% of 2,900+ submissions)
 - **ETHGlobal Tokyo 2026** (2026-09) · [Reckn](https://ethglobal.com/showcase/reckn-47t6m) · Uniswap Foundation, Best Uniswap Stack Contribution: **3rd place**
 - **Superteam Japan Cypherpunk Hackathon** (2025-11) · [DataSov](https://github.com/psyto/datasov) · NTT DOCOMO R&D Side Track (a side track of Colosseum Cypherpunk): **3rd place**
 
