@@ -3,7 +3,7 @@
 Founder of [fabrknt](https://fabrknt.com). 15 years building core banking systems; now an onchain product leader.
 I build onchain market infrastructure on Solana, Hyperliquid, Reth and Uniswap.
 
-### 🏆 Prizes
+### 🏆 Prizes & recognition
 
 - **ETHGlobal Agentic Markets** (2026-12) · [hookpit](https://ethglobal.com/showcase/hookpit-ckj2h) · Uniswap Foundation, Build with Uniswap: **2nd place**
 - **Colosseum Crypto World's Fair** (2026-10) · [Sworn](https://github.com/psyto/sworn) · Honorable Mention (top 4% of 2,900+ submissions)
