@@ -1,7 +1,7 @@
 ## Hiroyuki Saito · psyto
 
 Founder of [fabrknt](https://fabrknt.com). 15 years building core banking systems; now an onchain product leader.
-I build onchain market infrastructure on Solana, Hyperliquid, Reth and Uniswap.
+I build onchain market infrastructure on Solana, Hyperliquid, Reth, Uniswap and Tempo.
 
 ### 🏆 Prizes & recognition
 
