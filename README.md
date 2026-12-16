@@ -32,6 +32,9 @@ I build onchain market infrastructure on Solana, Hyperliquid, Reth and Uniswap.
 - [rdk](https://github.com/psyto/rdk): perp DEX building blocks in Rust, small crates you can use alone.
 - [rethlab](https://github.com/psyto/rethlab): read the Reth / Revm / Alloy / Foundry source line by line. 90+ lessons, EN/JA.
 
+**Tempo**
+- [sworn](https://github.com/psyto/sworn): proves a private Tempo Zone batch executed correctly, without publishing its transactions. Runs Tempo's own Zone verifier in SP1; the proof is checked on chain (Moderato testnet).
+
 ### Upstream
 
 Issues and fixes I sent to the projects I build on:
